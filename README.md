@@ -1,4 +1,3 @@
-# SCENARIO-BASED TEST 2
 
 ## Project Title: Weekly Temperature Analysis Using C
 
