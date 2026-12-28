@@ -96,7 +96,3 @@ Lowest temperature = 28.00
 ### 9. Conclusion
 
 This program successfully calculates the highest and lowest temperatures recorded over seven days using arrays, loops and conditional statements in C.
-
-### 10. Author
-
-Student Assignment Submission
