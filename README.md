@@ -1,6 +1,7 @@
 # Scenario-based-test-2
 
 #include <stdio.h>
+
 int main()
 {
     float temp[7], highest, lowest;
