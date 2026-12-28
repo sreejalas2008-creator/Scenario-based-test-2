@@ -16,14 +16,23 @@ C Programming
 ### 4. Algorithm
 
 Step 1 : Start
+
 Step 2 : Declare an array to store temperatures for seven days.
+
 Step 3 : Read the temperatures from the user.
+
 Step 4 : Initialize the highest and lowest values with the first day's temperature.
+
 Step 5 : Compare the remaining six temperatures.
+
 Step 6 : Update the highest value if a greater temperature is found.
+
 Step 7 : Update the lowest value if a smaller temperature is found.
+
 Step 8 : Display the highest and lowest temperatures.
+
 Step 9 : Stop
+
 
 ### 5. Source Code
 
